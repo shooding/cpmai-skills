@@ -1,0 +1,12 @@
+{
+  "name": "cpmai",
+  "description": "CPMAI (Cognitive Project Management for AI) skills — run AI/ML projects through the PMI-CPMAI v7 six-phase methodology: business understanding, data understanding, data preparation, model development, model evaluation, and operationalization, plus Go/No-Go gates, the Seven Patterns of AI, and exam prep.",
+  "version": "0.1.0",
+  "author": {
+    "name": "shooding",
+    "email": "shooding@gmail.com"
+  },
+  "homepage": "https://github.com/shooding/cpmai-skills",
+  "license": "MIT",
+  "keywords": ["cpmai", "pmi", "ai-project-management", "crisp-dm", "mlops", "ai-governance"]
+}

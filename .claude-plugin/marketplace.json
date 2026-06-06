@@ -1,0 +1,15 @@
+{
+  "name": "cpmai-skills",
+  "description": "Skills for managing AI/ML projects with the PMI-CPMAI v7 methodology — six phases, Go/No-Go gates, the Seven Patterns of AI, and exam prep.",
+  "owner": {
+    "name": "shooding",
+    "email": "shooding@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "cpmai",
+      "source": "./",
+      "description": "PMI-CPMAI v7 methodology skills for managing AI/ML projects end-to-end."
+    }
+  ]
+}
